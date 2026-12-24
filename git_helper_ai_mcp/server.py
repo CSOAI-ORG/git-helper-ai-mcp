@@ -2,7 +2,7 @@
 Git Helper AI MCP Server — Git analysis tools."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import re
 import time
