@@ -6,11 +6,11 @@ ENV PYTHONUNBUFFERED=1
 ENV PYTHONDONTWRITEBYTECODE=1
 
 COPY pyproject.toml .
-COPY server.py .
+COPY git_helper_ai_mcp ./git_helper_ai_mcp
 COPY src/ ./src/ 2>/dev/null || true
 
 RUN pip install --no-cache-dir mcp httpx pydantic
 
 EXPOSE 8000
 
-CMD ["python", "server.py"]
+CMD ["python", "-m", "git_helper_ai_mcp"]
